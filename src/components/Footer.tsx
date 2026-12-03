@@ -39,7 +39,7 @@ export default function Footer() {
               <a href="https://www.ungeneva.org/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {officialLinks.ungeneva}
               </a>
-              <a href="https://www.hi.org/en/news/no-to-the-return-of-antipersonnel-landmines" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
+              <a href="https://www.handicap-international.ch/fr/en-suisse" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
                 {officialLinks.hi}
               </a>
               <a href="https://www.swiss-visa.ch/ivis2/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>

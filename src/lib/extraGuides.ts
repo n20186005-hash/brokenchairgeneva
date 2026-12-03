@@ -32,8 +32,8 @@ export const extraGuides: Record<ExtraGuideSlug, Record<'en' | 'zh', GuideConten
           'The chair faces the Palais des Nations, where international diplomacy takes place. Its position turns a public sculpture into a direct appeal to decision-makers.',
         ] },
         { title: 'Who created the Broken Chair?', paragraphs: [
-          'Swiss artist Daniel Berset designed the sculpture at the request of Handicap International. Geneva Tourism describes the work as a 12-metre installation made from 5.5 tonnes of wood, present on the square since 1997.',
-          'The humanitarian organization is now also known internationally as Humanity & Inclusion. The work is associated with its campaign against anti-personnel landmines and with advocacy for those affected by explosive weapons.',
+          'Swiss artist Daniel Berset designed the sculpture at the request of Handicap International (Humanity & Inclusion). Geneva Tourism describes the work as a 12-metre installation made from 5.5 tonnes of wood, present on the square since 1997.',
+          'The work is associated with its campaign against anti-personnel landmines and with advocacy for those affected by explosive weapons.',
         ] },
         { title: 'What to observe in the sculpture', paragraphs: [
           'Look at the irregular fractured end rather than only the overall silhouette. From the side, the difference between the three supporting legs and the missing fourth leg becomes clearer.',
@@ -51,7 +51,7 @@ export const extraGuides: Record<ExtraGuideSlug, Record<'en' | 'zh', GuideConten
       ],
       faqs: [
         { question: 'Is Broken Chair a memorial or a sculpture?', answer: 'It is both: a monumental public sculpture that conveys a humanitarian message about anti-personnel landmines and their victims.' },
-        { question: 'Is it part of the United Nations?', answer: 'No. It is an artwork commissioned by Handicap International and placed opposite the UN at Place des Nations.' },
+        { question: 'Is it part of the United Nations?', answer: 'No. It is an artwork commissioned by Handicap International (Humanity & Inclusion) and placed opposite the UN at Place des Nations.' },
         { question: 'How long should I allow?', answer: 'Around 15–30 minutes is a practical estimate for viewing the sculpture and taking photographs; a nearby museum or UN tour requires more time.' },
       ],
     },
@@ -62,7 +62,7 @@ export const extraGuides: Record<ExtraGuideSlug, Record<'en' | 'zh', GuideConten
       intro: '断椅是一件刻意保留缺口的公共艺术作品。从万国广场远望，巨大的木椅失去一条椅腿却仍然屹立。这个看似简单的视觉反差，正是作品传达的人道主义讯息。',
       quickFacts: [
         { label: '艺术家', value: 'Daniel Berset（丹尼尔·贝尔塞）' },
-        { label: '委托机构', value: 'Handicap International（国际残障组织，现亦称 Humanity & Inclusion）' },
+        { label: '委托机构', value: 'Handicap International (Humanity & Inclusion)' },
         { label: '设立年份', value: '1997年' },
         { label: '高度', value: '12米' },
         { label: '材料与重量', value: '木材，约5.5吨' },
@@ -74,8 +74,8 @@ export const extraGuides: Record<ExtraGuideSlug, Record<'en' | 'zh', GuideConten
           '作品面对联合国日内瓦办事处所在的万国宫，将广场上的艺术表达转化为对国际决策者的公开呼吁。',
         ] },
         { title: '断椅是谁创作的？', paragraphs: [
-          '瑞士艺术家 Daniel Berset 应 Handicap International 邀请设计了这件作品。日内瓦旅游局记载，作品高12米、使用约5.5吨木材，自1997年起矗立于广场。',
-          '委托机构如今也使用 Humanity & Inclusion 名称。断椅与反步兵地雷倡议，以及关注爆炸性武器伤害者的行动密切相关。',
+          '瑞士艺术家 Daniel Berset 受 Handicap International (Humanity & Inclusion) 委托设计了这件作品。日内瓦旅游局记载，作品高12米、使用约5.5吨木材，自1997年起矗立于广场。',
+          '断椅与反步兵地雷倡议，以及关注爆炸性武器伤害者的行动密切相关。',
         ] },
         { title: '现场值得观察的细节', paragraphs: [
           '除了拍摄整座椅子，不妨仔细观察断腿末端不规则的木质裂面。从侧面看，支撑作品的三条椅腿与缺失的一条腿之间的反差更加明显。',
@@ -93,7 +93,7 @@ export const extraGuides: Record<ExtraGuideSlug, Record<'en' | 'zh', GuideConten
       ],
       faqs: [
         { question: '断椅是雕塑还是纪念碑？', answer: '两者皆是：它是一件大型公共艺术作品，也通过断裂的椅腿表达反地雷的人道主义诉求。' },
-        { question: '断椅属于联合国吗？', answer: '不是。它由 Handicap International 委托制作，设置在联合国万国宫对面的万国广场。' },
+        { question: '断椅属于联合国吗？', answer: '不是。它由 Handicap International (Humanity & Inclusion) 委托制作，设置在联合国万国宫对面的万国广场。' },
         { question: '参观需要多长时间？', answer: '单独欣赏和拍照可预留约15至30分钟；若加上博物馆或联合国导览，应另行安排时间。' },
       ],
     },

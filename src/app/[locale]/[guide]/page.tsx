@@ -50,7 +50,8 @@ export default async function ExtraGuidePage({ params }: { params: Promise<{ loc
   const sources = [
     { title: zh ? '日内瓦旅游局：断椅' : 'Geneva Tourism: Broken Chair', url: 'https://www.geneve.com/en/attractions/detail/broken-chair' },
     { title: zh ? '联合国日内瓦办事处：参观须知' : 'UN Geneva: Visiting the Palais des Nations', url: 'https://www.ungeneva.org/en/visit' },
-    { title: zh ? '国际残障组织：机构历史' : 'Humanity & Inclusion: Our history', url: 'https://www.hi.org/en/history' },
+    { title: zh ? 'Handicap International (Humanity & Inclusion)：瑞士机构介绍' : 'Handicap International (Humanity & Inclusion) in Switzerland', url: 'https://www.handicap-international.ch/fr/en-suisse' },
+    ...(guide === 'sculpture-facts' ? [{ title: zh ? 'Handicap International (Humanity & Inclusion)：断椅作品介绍' : 'Handicap International (Humanity & Inclusion): Discover Broken Chair', url: 'https://www.handicap-international.ch/en/broken-chair' }] : []),
   ];
   const jsonLd = {
     '@context': 'https://schema.org',

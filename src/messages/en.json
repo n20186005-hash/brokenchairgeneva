@@ -39,7 +39,7 @@
   },
   "intro": {
     "title": "Explore Broken Chair",
-    "description": "The Broken Chair is a monumental wooden sculpture located across the street from the Palace of Nations (United Nations European Headquarters) in Geneva, Switzerland. This iconic 12-metre-tall three-legged chair — a giant wooden chair, sometimes called the big chair of Geneva or the chair with the broken leg — was designed by Swiss artist Daniel Berset and constructed by carpenter Louis Genève. It symbolizes opposition to landmines and cluster bombs.",
+    "description": "The Broken Chair is a monumental wooden sculpture located across the street from the Palace of Nations (United Nations European Headquarters) in Geneva, Switzerland. This iconic 12-metre-tall three-legged chair — a giant wooden chair, sometimes called the big chair of Geneva or the chair with the broken leg — was commissioned by Handicap International (Humanity & Inclusion). Swiss artist Daniel Berset designed it, carpenter Louis Genève built it, and engineer Thomas Büchi was responsible for the structure. It symbolizes opposition to landmines and cluster bombs.",
     "breadcrumb": ["Broken Chair", "Geneva", "Genève", "Switzerland"],
     "visitGuide": {
       "title": "Visit Tips",
@@ -76,7 +76,7 @@
       {
         "id": "history",
         "title": "History & Origins",
-        "content": "The Broken Chair was originally commissioned by Handicap International in 1997 to urge all nations to sign the Ottawa Treaty banning landmines. It was initially planned to remain in front of the Palace of Nations for only three months, but due to its profound impact and strong public support, it was kept permanently."
+        "content": "The Broken Chair was originally commissioned by Handicap International (Humanity & Inclusion) in 1997 to urge all nations to sign the Ottawa Treaty banning landmines. It was initially planned to remain in front of the Palace of Nations for only three months, but due to its profound impact and strong public support, it was kept permanently."
       },
       {
         "id": "symbolism",
@@ -130,7 +130,7 @@
       },
       {
         "question": "Is the Broken Chair a sculpture or a monument?",
-        "answer": "Both. It is a 12-metre monumental wooden sculpture, but it also functions as a permanent public monument and memorial on Place des Nations, opposite the UN. It was commissioned by Handicap International in 1997 and kept in place by public demand."
+        "answer": "Both. It is a 12-metre monumental wooden sculpture, but it also functions as a permanent public monument and memorial on Place des Nations, opposite the UN. It was commissioned by Handicap International (Humanity & Inclusion) in 1997 and kept in place by public demand."
       }
     ]
   },
@@ -327,14 +327,14 @@
       "geneve": "Geneva Tourism",
       "geneve_ch": "Geneva City Government",
       "ungeneva": "UN Geneva (UNOG)",
-      "hi": "Handicap International",
+      "hi": "Handicap International (Humanity & Inclusion)",
       "visa": "Swiss-Visa System"
     },
     "disclaimer": "This website is an independent third-party tourism information project. We are not affiliated with the local government or any other official agencies."
   },
   "officialManagement": {
     "title": "About Broken Chair",
-    "text": "The Broken Chair was commissioned and is owned by Handicap International (now Humanity & Inclusion). The organization is an international NGO dedicated to supporting people with disabilities and vulnerable populations, with a particular focus on victims of landmines and cluster munitions. The sculpture's presence serves as a constant reminder to the international community of their commitments to the Ottawa Treaty and the Oslo Convention on Cluster Munitions."
+    "text": "The Broken Chair was commissioned and is owned by Handicap International (Humanity & Inclusion). The organization is an international NGO dedicated to supporting people with disabilities and vulnerable populations, with a particular focus on victims of landmines and cluster munitions. The sculpture's presence serves as a constant reminder to the international community of their commitments to the Ottawa Treaty and the Oslo Convention on Cluster Munitions."
   },
   "meaning": {
     "title": "What Does the Broken Chair in Geneva Represent?",
@@ -349,17 +349,17 @@
       {
         "id": "message",
         "title": "A message aimed directly at the United Nations",
-        "content": "The sculpture deliberately faces the Palace of Nations, a few metres away from the diplomats working inside. Its message: sign and honour the treaties banning anti-personnel mines and cluster munitions, support the victims and clear contaminated land. Since 2016, Handicap International has extended the chair's message to all explosive weapons used in populated areas."
+        "content": "The sculpture deliberately faces the Palace of Nations, a few metres away from the diplomats working inside. Its message: sign and honour the treaties banning anti-personnel mines and cluster munitions, support the victims and clear contaminated land. Since 2016, Handicap International (Humanity & Inclusion) has extended the chair's message to all explosive weapons used in populated areas."
       },
       {
         "id": "handicap-international",
-        "title": "Handicap International and the Ottawa Treaty",
-        "content": "Commissioned in 1997 by Handicap International (now Humanity & Inclusion) at the initiative of Paul Vermeulen, co-founder of Handicap International Switzerland, the chair was designed by Swiss artist Daniel Berset, built by carpenter Louis Genève and engineered by Thomas Büchi. It was intended to stay for only three months — just long enough to push governments to sign the Ottawa Treaty banning anti-personnel mines in December 1997."
+        "title": "Handicap International (Humanity & Inclusion) and the Ottawa Treaty",
+        "content": "Commissioned in 1997 by Handicap International (Humanity & Inclusion) at the initiative of Paul Vermeulen, co-founder of the organization’s Swiss branch, the chair was designed by Swiss artist Daniel Berset, built by carpenter Louis Genève and engineered by Thomas Büchi. It was intended to stay for only three months — just long enough to push governments to sign the Ottawa Treaty banning anti-personnel mines in December 1997."
       },
       {
         "id": "permanent",
         "title": "From a three-month installation to a permanent landmark",
-        "content": "Public support kept the chair on Place des Nations. When the square was redesigned in 2005 the sculpture was taken away, but it returned to its original spot on 26 February 2007 after a campaign led by Handicap International. In 2008 it supported the Oslo Convention banning cluster munitions. Restored in 2016 and again in July 2024, it was repaired between 24 March and 4 April 2025 after being damaged by an act of vandalism in December 2024."
+        "content": "Public support kept the chair on Place des Nations. When the square was redesigned in 2005 the sculpture was taken away, but it returned to its original spot on 26 February 2007 after a campaign led by Handicap International (Humanity & Inclusion). In 2008 it supported the Oslo Convention banning cluster munitions. Restored in 2016 and again in July 2024, it was repaired between 24 March and 4 April 2025 after being damaged by an act of vandalism in December 2024."
       },
       {
         "id": "how-it-was-built",
@@ -425,20 +425,20 @@
         "heading": "The message to the United Nations",
         "paragraphs": [
           "The monument deliberately faces the Palace of Nations, the European headquarters of the United Nations. It serves as a daily reminder to diplomats: honour the commitments made to ban anti-personnel mines and cluster munitions, assist the victims and clear contaminated land.",
-          "Handicap International has used the chair as a stage for successive campaigns — for the Ottawa Treaty (1997), the Oslo Convention on Cluster Munitions (2008), and since 2016 against the use of explosive weapons in populated areas."
+          "Handicap International (Humanity & Inclusion) has used the chair as a stage for successive campaigns — for the Ottawa Treaty (1997), the Oslo Convention on Cluster Munitions (2008), and since 2016 against the use of explosive weapons in populated areas."
         ]
       },
       {
         "heading": "Who created the Broken Chair?",
         "paragraphs": [
-          "The project was launched in 1997 by Handicap International (now Humanity & Inclusion), at the initiative of Paul Vermeulen, co-founder of Handicap International Switzerland. Swiss artist Daniel Berset designed the sculpture; carpenter Louis Genève built it and engineer Thomas Büchi oversaw its structure. It is made of 5.5 tonnes of Douglas fir wood and stands 12 metres tall."
+          "The project was launched in 1997 by Handicap International (Humanity & Inclusion), at the initiative of Paul Vermeulen, co-founder of the organization’s Swiss branch. Swiss artist Daniel Berset designed the sculpture; carpenter Louis Genève built it and engineer Thomas Büchi oversaw its structure. It is made of 5.5 tonnes of Douglas fir wood and stands 12 metres tall."
         ]
       },
       {
         "heading": "Why was it planned for only three months?",
         "paragraphs": [
           "The chair was installed on 18 August 1997 to push world governments to sign the Ottawa Treaty prohibiting the production, stockpiling, use and transfer of anti-personnel mines. The treaty was signed in December 1997, and the sculpture was originally meant to be dismantled at that point.",
-          "Its popularity was such that it stayed. When Place des Nations was renovated in 2005 the chair was removed, but a popular campaign led by Handicap International brought it back to its original location on 26 February 2007."
+          "Its popularity was such that it stayed. When Place des Nations was renovated in 2005 the chair was removed, but a popular campaign led by Handicap International (Humanity & Inclusion) brought it back to its original location on 26 February 2007."
         ]
       },
       {
@@ -458,7 +458,7 @@
       {
         "heading": "A people's monument: the 2005–2007 rescue",
         "paragraphs": [
-          "The chair owes its permanence to the people of Geneva. When the redevelopment of Place des Nations in 2005 put its future in doubt, a spontaneous public movement — and a campaign led by Handicap International — turned the planned removal into a symbol of its own.",
+          "The chair owes its permanence to the people of Geneva. When the redevelopment of Place des Nations in 2005 put its future in doubt, a spontaneous public movement — and a campaign led by Handicap International (Humanity & Inclusion) — turned the planned removal into a symbol of its own.",
           "Months of debate and petitions followed. On 26 February 2007 the chair was reinstalled at its original location, where it has stood ever since: a monument that survives because people chose to keep it."
         ]
       }
@@ -468,7 +468,7 @@
       {
         "year": "1997",
         "title": "18 August — the giant chair arrives at Place des Nations",
-        "content": "Handicap International installs the sculpture to rally governments and public opinion against the humanitarian crisis caused by anti-personnel mines."
+        "content": "Handicap International (Humanity & Inclusion) installs the sculpture to rally governments and public opinion against the humanitarian crisis caused by anti-personnel mines."
       },
       {
         "year": "1997",
@@ -478,7 +478,7 @@
       {
         "year": "2005",
         "title": "An uncertain future",
-        "content": "The renovation of Place des Nations threatens the sculpture's future; Handicap International organises a support movement."
+        "content": "The renovation of Place des Nations threatens the sculpture's future; Handicap International (Humanity & Inclusion) organises a support movement."
       },
       {
         "year": "2007",
@@ -493,7 +493,7 @@
       {
         "year": "2016",
         "title": "A new battle: explosive weapons",
-        "content": "Handicap International gives the monument a new role in its 'NO to the bombing of civilians' campaign."
+        "content": "Handicap International (Humanity & Inclusion) gives the monument a new role in its 'NO to the bombing of civilians' campaign."
       },
       {
         "year": "2024",
@@ -521,7 +521,7 @@
         "url": "https://www.geneve.ch/broken-chair"
       },
       {
-        "name": "Handicap International / Humanity & Inclusion — Discover Broken Chair",
+        "name": "Handicap International (Humanity & Inclusion) — Discover Broken Chair",
         "url": "https://www.handicap-international.ch/en/broken-chair"
       },
       {

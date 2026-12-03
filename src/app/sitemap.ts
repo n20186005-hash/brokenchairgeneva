@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/visitor-guide', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/sculpture-facts', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/place-des-nations-walk', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/musee-ariana-ceramics-glass', priority: 0.7, changeFrequency: 'monthly' as const },
     ...Object.keys(nearbyAttractions).map((slug) => ({
       path: '/attractions/' + slug,
       priority: 0.8,
@@ -29,7 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const url = `${base}/${locale}${page.path}`;
       entries.push({
         url,
-        lastModified: new Date(siteConfig.contentUpdated),
+        lastModified: new Date(page.path === '/musee-ariana-ceramics-glass' ? '2026-12-02' : siteConfig.contentUpdated),
         changeFrequency: page.changeFrequency,
         priority: page.priority,
         alternates: {
